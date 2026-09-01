@@ -1,0 +1,616 @@
+{
+  "schema_version": "1.0",
+  "generated_from": "TheVeinLedgerUP8InventoryLogUPDATED.xlsx",
+  "record_count": 16,
+  "image_count": 32,
+  "records": [
+    {
+      "rock_id": "UP8-SIM-001",
+      "mineral_type": "Red Jasper",
+      "specifications": "1W 0.8H 1.6L  0.025kg",
+      "description_story_snippet": "Pulled from the Similkameen. Field Note — UP8-SIM-01\nLithology: Red Jasper (cryptocrystalline quartz, hematite-stained)\nTumbled cobble, brick-red to maroon body — coloration from hematite/iron-oxide staining through the cryptocrystalline quartz matrix characteristic of jasper. Surface shows at least two visible healed fractures, infilled with pale quartz veinlets — evidence of a fracture-and-reseal cycle prior to or during transport. Rounded, low-relief form with smooth cortex indicates prolonged fluvial tumbling; minor surface pitting and hairline crazing consistent with extended time in a high-energy gravel bar environment. Hardness ~6.5–7 (Mohs), consistent with jasper.\nRecovered hand-dug from the Similkameen Corridor (site code SIM).",
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 85.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": "High priority signature piece. Source story strong for marketing.",
+      "area": "SIM",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": "Similkameen River jasper corridor",
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.5,
+      "provenance_status": "PARTIAL",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-sim-001/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/13JDcUSPtOrVhi4rDEALlXfMnPN-2PgpM/view?usp=drivesdk",
+          "drive_file_id": "13JDcUSPtOrVhi4rDEALlXfMnPN-2PgpM",
+          "width": 1653,
+          "height": 1982
+        },
+        "secondary": {
+          "path": "images/up8-sim-001/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1ZlDCjaDTouVZ0bs82caKKt8PTUOUuL_H/view?usp=drivesdk",
+          "drive_file_id": "1ZlDCjaDTouVZ0bs82caKKt8PTUOUuL_H",
+          "width": 1868,
+          "height": 1906
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-SIM-002",
+      "mineral_type": "Polychrome Jasper",
+      "specifications": "1.9W 1.7 H 2L.  0.110kg",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 55.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": "Nice contrast. Good for variety in listings.",
+      "area": "SIM",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": "Similkameen River jasper corridor",
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.5,
+      "provenance_status": "PARTIAL",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-sim-002/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1IMyN2-EwH1zWtMmwDuuYlWkp1LV5EzEN/view?usp=drivesdk",
+          "drive_file_id": "1IMyN2-EwH1zWtMmwDuuYlWkp1LV5EzEN",
+          "width": 1834,
+          "height": 2212
+        },
+        "secondary": {
+          "path": "images/up8-sim-002/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1N5x1wH5-k-ovhpsi65lXgX7ofFku34ab/view?usp=drivesdk",
+          "drive_file_id": "1N5x1wH5-k-ovhpsi65lXgX7ofFku34ab",
+          "width": 1976,
+          "height": 2103
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-SIM-003",
+      "mineral_type": "Picture Jasper",
+      "specifications": "0.9W 0.5H 1.5L   0.010 kg",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 72.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": "Matrix cleaning is delicate work. Potential high-value specimen.",
+      "area": "SIM",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": "Similkameen River jasper corridor",
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.5,
+      "provenance_status": "PARTIAL",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-sim-003/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1JuRl0-61MHxCfUuv20mQBkAwdO9NoFfm/view?usp=drivesdk",
+          "drive_file_id": "1JuRl0-61MHxCfUuv20mQBkAwdO9NoFfm",
+          "width": 1766,
+          "height": 1682
+        },
+        "secondary": {
+          "path": "images/up8-sim-003/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1RFbTC4Gv4pH-is9zeAId_YW_VMM77lqh/view?usp=drivesdk",
+          "drive_file_id": "1RFbTC4Gv4pH-is9zeAId_YW_VMM77lqh",
+          "width": 1158,
+          "height": 1344
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-SIM-004",
+      "mineral_type": "Banded Jasper",
+      "specifications": "0.9W0.4H 1.6L.  9.59 grams",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 95.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": "Excellent example of full pipeline success. Repeat this storytelling approach.",
+      "area": "SIM",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": "Similkameen River jasper corridor",
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.5,
+      "provenance_status": "PARTIAL",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-sim-004/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/13O501HGonEZb6Wq_qnSpBK5S2mIJ432V/view?usp=drivesdk",
+          "drive_file_id": "13O501HGonEZb6Wq_qnSpBK5S2mIJ432V",
+          "width": 1520,
+          "height": 1894
+        },
+        "secondary": {
+          "path": "images/up8-sim-004/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1o1QVQgN07BUmUconBgOx-cbqiFx1T9ZS/view?usp=drivesdk",
+          "drive_file_id": "1o1QVQgN07BUmUconBgOx-cbqiFx1T9ZS",
+          "width": 1766,
+          "height": 1576
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-SIM-005",
+      "mineral_type": "Jasper",
+      "specifications": "1W .5H 1.3L.  13.28 grams",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 38.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw storage",
+      "notes_reorder_alerts": "Batch of 2 similar pieces. Good entry-level price point.",
+      "area": "SIM",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": "Similkameen River jasper corridor",
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.5,
+      "provenance_status": "PARTIAL",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-sim-005/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1pAjqWW8WUlTXconk0sNwpxprjl-_lsax/view?usp=drivesdk",
+          "drive_file_id": "1pAjqWW8WUlTXconk0sNwpxprjl-_lsax",
+          "width": 1233,
+          "height": 1579
+        },
+        "secondary": {
+          "path": "images/up8-sim-005/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1JfhWFVheuJvimeg5HaMh4TAjmmiz6Ise/view?usp=drivesdk",
+          "drive_file_id": "1JfhWFVheuJvimeg5HaMh4TAjmmiz6Ise",
+          "width": 1315,
+          "height": 1553
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-HED-001",
+      "mineral_type": "Okanagan Sunshine Jasper",
+      "specifications": "3.1W1.6H 4.8L.  0.535kg",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 80.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw storage",
+      "notes_reorder_alerts": null,
+      "area": "HED",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": null,
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.3333333333,
+      "provenance_status": "MISSING",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-hed-001/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1hjBR9qmZ-98qHtp4UQtjHCAuQf8ESIxr/view?usp=drivesdk",
+          "drive_file_id": "1hjBR9qmZ-98qHtp4UQtjHCAuQf8ESIxr",
+          "width": 3181,
+          "height": 1959
+        },
+        "secondary": {
+          "path": "images/up8-hed-001/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1oqxdnWZEoipWGvnhIZhQi1tNnwWpBs5c/view?usp=drivesdk",
+          "drive_file_id": "1oqxdnWZEoipWGvnhIZhQi1tNnwWpBs5c",
+          "width": 2963,
+          "height": 1901
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-SUM-001",
+      "mineral_type": "Spiderweb Obsidian",
+      "specifications": "0.9W 0.6H 1.1L 10.88 grams",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 40.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw storage",
+      "notes_reorder_alerts": null,
+      "area": "SUM",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": "Summerland",
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.5,
+      "provenance_status": "PARTIAL",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-sum-001/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1Fi8GTIExywBQs902lUZImq5HAyRxENlu/view?usp=drivesdk",
+          "drive_file_id": "1Fi8GTIExywBQs902lUZImq5HAyRxENlu",
+          "width": 1793,
+          "height": 2302
+        },
+        "secondary": {
+          "path": "images/up8-sum-001/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1JWAWYeFGJG49OFR1LvjNu96-ufqnjWfb/view?usp=drivesdk",
+          "drive_file_id": "1JWAWYeFGJG49OFR1LvjNu96-ufqnjWfb",
+          "width": 1313,
+          "height": 1644
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-OKAN-001",
+      "mineral_type": "Quartz Vein River Pebble",
+      "specifications": "1.2W 1.9ah1.5L.  42.54 grams",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 28.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": null,
+      "notes_reorder_alerts": null,
+      "area": "OKAN",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": null,
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.3333333333,
+      "provenance_status": "MISSING",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-okan-001/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1XJCqjxCfGzxJmqGYJJ7WfFV0xKPPlsk-/view?usp=drivesdk",
+          "drive_file_id": "1XJCqjxCfGzxJmqGYJJ7WfFV0xKPPlsk-",
+          "width": 1800,
+          "height": 2023
+        },
+        "secondary": {
+          "path": "images/up8-okan-001/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1yd-D57md571W-fs7jQhTWuOKYT8uLv2C/view?usp=drivesdk",
+          "drive_file_id": "1yd-D57md571W-fs7jQhTWuOKYT8uLv2C",
+          "width": 2126,
+          "height": 2292
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-SIM-006",
+      "mineral_type": "Banded Jasper",
+      "specifications": "0.6W 0.7H 1.7 L.  14.86 grams",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 85.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": null,
+      "area": "SIM",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": "Similkameen River jasper corridor",
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.5,
+      "provenance_status": "PARTIAL",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-sim-006/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1UkUMSGqjQ5-exp7lVnbWriTztzj8aVLH/view?usp=drivesdk",
+          "drive_file_id": "1UkUMSGqjQ5-exp7lVnbWriTztzj8aVLH",
+          "width": 2126,
+          "height": 1245
+        },
+        "secondary": {
+          "path": "images/up8-sim-006/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1hE8vLgFasUcj65p-b2TOQerTpP2ZbKTz/view?usp=drivesdk",
+          "drive_file_id": "1hE8vLgFasUcj65p-b2TOQerTpP2ZbKTz",
+          "width": 2129,
+          "height": 1359
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-SIM-007",
+      "mineral_type": "Yellow Jasper",
+      "specifications": "1.2W 0.7H 1.6L.  23.22 grams",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 42.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": null,
+      "area": "SIM",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": "Similkameen River jasper corridor",
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.5,
+      "provenance_status": "PARTIAL",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-sim-007/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1e1tXhAPPmG2AO16ZTCygonjUH92rxPHG/view?usp=drivesdk",
+          "drive_file_id": "1e1tXhAPPmG2AO16ZTCygonjUH92rxPHG",
+          "width": 2369,
+          "height": 1999
+        },
+        "secondary": {
+          "path": "images/up8-sim-007/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1X5tFErrh7TqylhXTVeX71C1jwVeVLerY/view?usp=drivesdk",
+          "drive_file_id": "1X5tFErrh7TqylhXTVeX71C1jwVeVLerY",
+          "width": 2467,
+          "height": 1608
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-OKAN-002",
+      "mineral_type": "Petrified Wood",
+      "specifications": "1.5W 0.4H 3.2L   0.130kg",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 55.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": null,
+      "area": "OKAN",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": null,
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.3333333333,
+      "provenance_status": "MISSING",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-okan-002/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/11YpvhnwhiKL2jzjpZBOKLNfh9NbOiwcN/view?usp=drivesdk",
+          "drive_file_id": "11YpvhnwhiKL2jzjpZBOKLNfh9NbOiwcN",
+          "width": 1679,
+          "height": 3062
+        },
+        "secondary": {
+          "path": "images/up8-okan-002/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1-1zdRbSwF_KyxTWRc3GRBQj2v9r13pTU/view?usp=drivesdk",
+          "drive_file_id": "1-1zdRbSwF_KyxTWRc3GRBQj2v9r13pTU",
+          "width": 1660,
+          "height": 3053
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-OLIROX-001",
+      "mineral_type": "Quartz",
+      "specifications": "3.9W 1.8H 4.8L   0.830kg",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 45.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": null,
+      "area": "OLIROX",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": null,
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.3333333333,
+      "provenance_status": "MISSING",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-olirox-001/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1XSmq4bMFh1IWChto_aNtRhpNO-1Zw_aw/view?usp=drivesdk",
+          "drive_file_id": "1XSmq4bMFh1IWChto_aNtRhpNO-1Zw_aw",
+          "width": 2290,
+          "height": 2368
+        },
+        "secondary": {
+          "path": "images/up8-olirox-001/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/14Hqw3hq-AJODHolUQ_S3RVINH2Ylm7Rk/view?usp=drivesdk",
+          "drive_file_id": "14Hqw3hq-AJODHolUQ_S3RVINH2Ylm7Rk",
+          "width": 2188,
+          "height": 2222
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-OLI-001",
+      "mineral_type": "Yellow Jasper",
+      "specifications": "3W 3H 3L.  0.230kg",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 50.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": null,
+      "area": "OLI",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": null,
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.3333333333,
+      "provenance_status": "MISSING",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-oli-001/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1uQxyd6lnYFn4WduiFOpBWZL4NUPbCXCM/view?usp=drivesdk",
+          "drive_file_id": "1uQxyd6lnYFn4WduiFOpBWZL4NUPbCXCM",
+          "width": 2263,
+          "height": 1997
+        },
+        "secondary": {
+          "path": "images/up8-oli-001/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1dvvgnn_BXh7I2g2fzuPholJL9LUpPmjd/view?usp=drivesdk",
+          "drive_file_id": "1dvvgnn_BXh7I2g2fzuPholJL9LUpPmjd",
+          "width": 1802,
+          "height": 1699
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-OLI-002",
+      "mineral_type": "Pyrite",
+      "specifications": "2.1W 1.7H 1.5L.  50.38 grams",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 50.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": null,
+      "area": "OLI",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": null,
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.3333333333,
+      "provenance_status": "MISSING",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-oli-002/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1lj3jEB_yNNJsTaTYgwkK043vn98nXyll/view?usp=drivesdk",
+          "drive_file_id": "1lj3jEB_yNNJsTaTYgwkK043vn98nXyll",
+          "width": 1425,
+          "height": 1430
+        },
+        "secondary": {
+          "path": "images/up8-oli-002/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1WMfqFOEFAyMwdM201MiGLgIbaTjC5D0i/view?usp=drivesdk",
+          "drive_file_id": "1WMfqFOEFAyMwdM201MiGLgIbaTjC5D0i",
+          "width": 1865,
+          "height": 1267
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-OLIROX-002",
+      "mineral_type": "Limonite Goethite",
+      "specifications": "2.9W 1.7H 4.1L.    0.435kg",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 40.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": null,
+      "area": "OLIROX",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": null,
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.3333333333,
+      "provenance_status": "MISSING",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-olirox-002/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1I5OTdRiDdl9phSPj6jg3Nfz7hqpWE8LZ/view?usp=drivesdk",
+          "drive_file_id": "1I5OTdRiDdl9phSPj6jg3Nfz7hqpWE8LZ",
+          "width": 3120,
+          "height": 1866
+        },
+        "secondary": {
+          "path": "images/up8-olirox-002/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1MpSg7KrgDMw0Ka5yXt4_l_NniZOWm2-D/view?usp=drivesdk",
+          "drive_file_id": "1MpSg7KrgDMw0Ka5yXt4_l_NniZOWm2-D",
+          "width": 2698,
+          "height": 2319
+        }
+      }
+    },
+    {
+      "rock_id": "UP8-HED-002",
+      "mineral_type": "Crinoid Fossil Limestone",
+      "specifications": "1.6W 1.1 H 2L.  76.35 grams",
+      "description_story_snippet": null,
+      "source_location_ethics": "Self-collected",
+      "current_stock": 1.0,
+      "status": "Raw / Logged",
+      "unit_est_value_cad": 50.0,
+      "last_movement_date": "07/07/2026 12:00:00 p.m",
+      "current_location_or_stage": "Raw Storage",
+      "notes_reorder_alerts": null,
+      "area": "HED",
+      "collection_date": null,
+      "collector": "Morgan",
+      "location_name": null,
+      "land_status_tenure": null,
+      "access_permission_basis": null,
+      "provenance_score": 0.3333333333,
+      "provenance_status": "MISSING",
+      "provenance_statement": null,
+      "images": {
+        "primary": {
+          "path": "images/up8-hed-002/primary.jpg",
+          "source_url": "https://drive.google.com/file/d/1mZurQi4MPhtixTkfoEeU5w3Qej05hpFZ/view?usp=drivesdk",
+          "drive_file_id": "1mZurQi4MPhtixTkfoEeU5w3Qej05hpFZ",
+          "width": 1608,
+          "height": 1870
+        },
+        "secondary": {
+          "path": "images/up8-hed-002/secondary.jpg",
+          "source_url": "https://drive.google.com/file/d/1d-My3hORuNIOxQTInV6yxtbC0QkNxrH4/view?usp=drivesdk",
+          "drive_file_id": "1d-My3hORuNIOxQTInV6yxtbC0QkNxrH4",
+          "width": 1693,
+          "height": 1402
+        }
+      }
+    }
+  ]
+}
